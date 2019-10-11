@@ -12,6 +12,6 @@
 
 ## Summary
 
-## List of files modified:
+### List of files modified:
 
-## List of files added:
+### List of files added:
