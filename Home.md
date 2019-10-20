@@ -10,6 +10,10 @@
   Doc Link: https://docs.google.com/document/d/1kC0XgYljhJjYgcZ4VVaxsf_UNCTt5RWTcR7CQKEKpEY/edit?usp=sharing
 * Modified ns-3 examples.
 
+### Week 3 (October 14-19, 2019)
+* Checked all the library files used in the tcp examples code
+* Checked the bandwidth, throughput and RTT calculation in ns3.
+
 ## Summary
 
 ### List of files modified:
