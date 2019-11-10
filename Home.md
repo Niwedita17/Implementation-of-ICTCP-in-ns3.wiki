@@ -16,10 +16,10 @@
 
 ### Week4 (October 21-26, 2019)
 * Created Tcp-Ictcp.{h,cc} files with reference to Tcp-Vegas
-* Studied Tcp-Vegas
+* Listed out the methods and variables required for ICTCP algorithm.
 
 ### Week5 (October 28- November 2, 2019)
-* Improved Tcp-Ictcp.{h,cc} files to implement ICTCP algorithm
+* Modified Tcp-Ictcp.{h,cc} files to implement ICTCP algorithm
 * Included methods required for ICTCP implementation.
 
 ### Week6 (November 4-9, 2019)
