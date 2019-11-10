@@ -15,7 +15,7 @@
 * Checked the bandwidth, throughput and RTT calculation in ns3.
 
 ### Week4 (October 21-26, 2019)
-* Created Tcp-Ictcp.{h,cc} files with reference to Tcp-Vegas
+* Created Tcp-Ictcp.{h,cc} files with reference to Tcp-Vegas and Tcp-Veno
 * Listed out the methods and variables required for ICTCP algorithm.
 
 ### Week5 (October 28- November 2, 2019)
